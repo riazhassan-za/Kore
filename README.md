@@ -1,3 +1,11 @@
+> [!NOTE]
+> **This is a temporary fork of the official [Kore](https://github.com/xbmc/Kore) project.**
+> It only exists to hold changes until they are merged into the original project:
+>
+> - Queue entire folders (including sub-folders) from the file browser by long-pressing a folder: [xbmc/Kore#1070](https://github.com/xbmc/Kore/pull/1070)
+>
+> Once the changes are merged, please use the original project at https://github.com/xbmc/Kore.
+
 [![Build App](https://github.com/xbmc/Kore/actions/workflows/build.yml/badge.svg)](https://github.com/xbmc/Kore/actions/workflows/build.yml)
 [![Translations](https://kodi.weblate.cloud/widgets/kodi-remotes/-/kore/svg-badge.svg)](https://kodi.weblate.cloud/engage/kodi-remotes/)
 
